@@ -1,0 +1,10 @@
+.breadcrumb li:before {
+  content: ' > ';
+  margin: 0 10px;
+}
+@media (min-width: 1620px) {
+  #site-branding .region-header {
+    padding-left: 0;
+    padding-right: 0;
+  }
+}

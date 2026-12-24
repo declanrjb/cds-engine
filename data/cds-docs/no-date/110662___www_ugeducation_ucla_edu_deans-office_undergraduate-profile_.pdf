@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en-US" class="html_stretched responsive av-preloader-disabled  html_header_top html_logo_left html_bottom_nav_header html_menu_left html_custom html_header_sticky_disabled html_header_shrinking_disabled html_header_topbar_active html_mobile_menu_tablet html_header_searchicon html_content_align_center html_header_unstick_top_disabled html_header_stretch_disabled html_av-submenu-hidden html_av-submenu-display-click html_av-overlay-side html_av-overlay-side-classic html_av-submenu-noclone html_entry_id_1170 av-cookies-no-cookie-consent av-no-preview av-default-lightbox html_text_menu_active av-mobile-menu-switch-default">
+<head>
+<meta charset="UTF-8" />
+
+
+<!-- mobile setting -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Scripts/CSS and wp_head hook -->
+<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />
+
+	<!-- This site is optimized with the Yoast SEO plugin v21.9 - https://yoast.com/wordpress/plugins/seo/ -->
+	<title>Undergraduate Profile - UCLA Undergraduate Education</title>
+	<meta name="description" content="The Undergraduate Profile provides information about the undergraduate population at UCLA." />
+	<link rel="canonical" href="https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/" />
+	<meta property="og:locale" content="en_US" />
+	<meta property="og:type" content="article" />
+	<meta property="og:title" content="Undergraduate Profile - UCLA Undergraduate Education" />
+	<meta property="og:description" content="The Undergraduate Profile provides information about the undergraduate population at UCLA." />
+	<meta property="og:url" content="https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/" />
+	<meta property="og:site_name" content="UCLA Undergraduate Education" />
+	<meta property="article:publisher" content="https://www.facebook.com/uclacollege/" />
+	<meta property="article:modified_time" content="2026-08-11T18:43:23+00:00" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:label1" content="Est. reading time" />
+	<meta name="twitter:data1" content="1 minute" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/","url":"https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/","name":"Undergraduate Profile - UCLA Undergraduate Education","isPartOf":{"@id":"https://www.ugeducation.ucla.edu/#website"},"datePublished":"2024-10-04T23:22:30+00:00","dateModified":"2026-08-11T18:43:23+00:00","description":"The Undergraduate Profile provides information about the undergraduate population at UCLA.","breadcrumb":{"@id":"https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/"]}]},{"@type":"BreadcrumbList","@id":"https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.ugeducation.ucla.edu/"},{"@type":"ListItem","position":2,"name":"Dean&#8217;s Office","item":"https://www.ugeducation.ucla.edu/deans-office/"},{"@type":"ListItem","position":3,"name":"Undergraduate Profile"}]},{"@type":"WebSite","@id":"https://www.ugeducation.ucla.edu/#website","url":"https://www.ugeducation.ucla.edu/","name":"UCLA Undergraduate Education","description":"","publisher":{"@id":"https://www.ugeducation.ucla.edu/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://www.ugeducation.ucla.edu/?s={search_term_string}"},"query-input":"required name=search_term_string"}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://www.ugeducation.ucla.edu/#organization","name":"UCLA Undergraduate Education","url":"https://www.ugeducation.ucla.edu/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://www.ugeducation.ucla.edu/#/schema/logo/image/","url":"https://www.ugeducation.ucla.edu/wp-content/uploads/2025/01/Bxd_Blk_UndergradEdu_B.png","contentUrl":"https://www.ugeducation.ucla.edu/wp-content/uploads/2025/01/Bxd_Blk_UndergradEdu_B.png","width":1076,"height":346,"caption":"UCLA Undergraduate Education"},"image":{"@id":"https://www.ugeducation.ucla.edu/#/schema/logo/image/"},"sameAs":["https://www.facebook.com/uclacollege/"]}]}</script>
+	<!-- / Yoast SEO plugin. -->
+
+
+<link rel="alternate" type="application/rss+xml" title="UCLA Undergraduate Education &raquo; Feed" href="https://www.ugeducation.ucla.edu/feed/" />
+<link rel="alternate" type="application/rss+xml" title="UCLA Undergraduate Education &raquo; Comments Feed" href="https://www.ugeducation.ucla.edu/comments/feed/" />
+<script type="text/javascript">
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/www.ugeducation.ucla.edu\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.3.15"}};
+/*! This file is auto-generated */
+!function(i,n){var o,s,e;function c(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function p(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data),r=(e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0),new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data));return t.every(function(e,t){return e===r[t]})}function u(e,t,n){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\uddfa\ud83c\uddf3","\ud83c\uddfa\u200b\ud83c\uddf3")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!n(e,"\ud83e\udef1\ud83c\udffb\u200d\ud83e\udef2\ud83c\udfff","\ud83e\udef1\ud83c\udffb\u200b\ud83e\udef2\ud83c\udfff")}return!1}function f(e,t,n){var r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):i.createElement("canvas"),a=r.getContext("2d",{willReadFrequently:!0}),o=(a.textBaseline="top",a.font="600 32px Arial",{});return e.forEach(function(e){o[e]=t(a,e,n)}),o}function t(e){var t=i.createElement("script");t.src=e,t.defer=!0,i.head.appendChild(t)}"undefined"!=typeof Promise&&(o="wpEmojiSettingsSupports",s=["flag","emoji"],n.supports={everything:!0,everythingExceptFlag:!0},e=new Promise(function(e){i.addEventListener("DOMContentLoaded",e,{once:!0})}),new Promise(function(t){var n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"}),a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=function(e){c(n=e.data),a.terminate(),t(n)})}catch(e){}c(n=f(s,u,p))}t(n)}).then(function(e){for(var t in e)n.supports[t]=e[t],n.supports.everything=n.supports.everything&&n.supports[t],"flag"!==t&&(n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&n.supports[t]);n.supports.everythingExceptFlag=n.supports.everythingExceptFlag&&!n.supports.flag,n.DOMReady=!1,n.readyCallback=function(){n.DOMReady=!0}}).then(function(){return e}).then(function(){var e;n.supports.everything||(n.readyCallback(),(e=n.source||{}).concatemoji?t(e.concatemoji):e.wpemoji&&e.twemoji&&(t(e.twemoji),t(e.wpemoji)))}))}((window,document),window._wpemojiSettings);
+</script>
+<style type="text/css">
+img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 0.07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}
+</style>
+	<link rel='stylesheet' id='avia-grid-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/grid.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-base-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/base.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-layout-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/layout.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-blog-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/blog/blog.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-postslider-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/postslider/postslider.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-button-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/buttons/buttons.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-buttonrow-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/buttonrow/buttonrow.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-comments-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/comments/comments.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow/slideshow.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-contentpartner-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/contentslider/contentslider.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-gallery-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery/gallery.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-gallery-hor-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery_horizontal/gallery_horizontal.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-gridrow-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/grid_row/grid_row.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-heading-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/heading/heading.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-hr-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/hr/hr.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-icon-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/icon/icon.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-iconlist-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/iconlist/iconlist.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-image-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/image/image.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-masonry-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/masonry_entries/masonry_entries.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-siteloader-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/avia-snippet-site-preloader.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-feature-image-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_feature_image/slideshow_feature_image.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-fullsize-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_fullsize/slideshow_fullsize.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-slideshow-fullscreen-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_fullscreen/slideshow_fullscreen.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-social-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/social_share/social_share.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-table-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/table/table.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-tabs-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/tabs/tabs.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-team-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/team/team.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-testimonials-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/testimonials/testimonials.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-toggles-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/toggles/toggles.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-module-video-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/video/video.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='wp-block-library-css' href='https://www.ugeducation.ucla.edu/wp-includes/css/dist/block-library/style.min.css?ver=6.3.15' type='text/css' media='all' />
+<style id='global-styles-inline-css' type='text/css'>
+body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--metallic-red: #b02b2c;--wp--preset--color--maximum-yellow-red: #edae44;--wp--preset--color--yellow-sun: #eeee22;--wp--preset--color--palm-leaf: #83a846;--wp--preset--color--aero: #7bb0e7;--wp--preset--color--old-lavender: #745f7e;--wp--preset--color--steel-teal: #5f8789;--wp--preset--color--raspberry-pink: #d65799;--wp--preset--color--medium-turquoise: #4ecac2;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 1rem;--wp--preset--font-size--medium: 1.125rem;--wp--preset--font-size--large: 1.75rem;--wp--preset--font-size--x-large: clamp(1.75rem, 3vw, 2.25rem);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}body { margin: 0;--wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1130px; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}body .is-layout-grid{display: grid;}body .is-layout-grid > *{margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}a:where(:not(.wp-element-button)){text-decoration: underline;}.wp-element-button, .wp-block-button__link{background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;line-height: inherit;padding: calc(0.667em + 2px) calc(1.333em + 2px);text-decoration: none;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-metallic-red-color{color: var(--wp--preset--color--metallic-red) !important;}.has-maximum-yellow-red-color{color: var(--wp--preset--color--maximum-yellow-red) !important;}.has-yellow-sun-color{color: var(--wp--preset--color--yellow-sun) !important;}.has-palm-leaf-color{color: var(--wp--preset--color--palm-leaf) !important;}.has-aero-color{color: var(--wp--preset--color--aero) !important;}.has-old-lavender-color{color: var(--wp--preset--color--old-lavender) !important;}.has-steel-teal-color{color: var(--wp--preset--color--steel-teal) !important;}.has-raspberry-pink-color{color: var(--wp--preset--color--raspberry-pink) !important;}.has-medium-turquoise-color{color: var(--wp--preset--color--medium-turquoise) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-metallic-red-background-color{background-color: var(--wp--preset--color--metallic-red) !important;}.has-maximum-yellow-red-background-color{background-color: var(--wp--preset--color--maximum-yellow-red) !important;}.has-yellow-sun-background-color{background-color: var(--wp--preset--color--yellow-sun) !important;}.has-palm-leaf-background-color{background-color: var(--wp--preset--color--palm-leaf) !important;}.has-aero-background-color{background-color: var(--wp--preset--color--aero) !important;}.has-old-lavender-background-color{background-color: var(--wp--preset--color--old-lavender) !important;}.has-steel-teal-background-color{background-color: var(--wp--preset--color--steel-teal) !important;}.has-raspberry-pink-background-color{background-color: var(--wp--preset--color--raspberry-pink) !important;}.has-medium-turquoise-background-color{background-color: var(--wp--preset--color--medium-turquoise) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-metallic-red-border-color{border-color: var(--wp--preset--color--metallic-red) !important;}.has-maximum-yellow-red-border-color{border-color: var(--wp--preset--color--maximum-yellow-red) !important;}.has-yellow-sun-border-color{border-color: var(--wp--preset--color--yellow-sun) !important;}.has-palm-leaf-border-color{border-color: var(--wp--preset--color--palm-leaf) !important;}.has-aero-border-color{border-color: var(--wp--preset--color--aero) !important;}.has-old-lavender-border-color{border-color: var(--wp--preset--color--old-lavender) !important;}.has-steel-teal-border-color{border-color: var(--wp--preset--color--steel-teal) !important;}.has-raspberry-pink-border-color{border-color: var(--wp--preset--color--raspberry-pink) !important;}.has-medium-turquoise-border-color{border-color: var(--wp--preset--color--medium-turquoise) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-post-template.is-layout-flex){gap: 1.25em;}:where(.wp-block-post-template.is-layout-grid){gap: 1.25em;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}:where(.wp-block-columns.is-layout-grid){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}
+</style>
+<link rel='stylesheet' id='cntctfrm_form_style-css' href='https://www.ugeducation.ucla.edu/wp-content/plugins/contact-form-plugin/css/form_style.css?ver=4.3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='events-manager-css' href='https://www.ugeducation.ucla.edu/wp-content/plugins/events-manager/includes/css/events-manager.min.css?ver=6.5.2' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-scs-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/shortcodes.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-fold-unfold-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/avia-snippet-fold-unfold.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-popup-css-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/aviapopup/magnific-popup.min.css?ver=5.6.8' type='text/css' media='screen' />
+<link rel='stylesheet' id='avia-lightbox-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/avia-snippet-lightbox.css?ver=5.6.8' type='text/css' media='screen' />
+<link rel='stylesheet' id='avia-widget-css-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/avia-snippet-widget.css?ver=5.6.8' type='text/css' media='screen' />
+<link rel='stylesheet' id='avia-dynamic-css' href='https://www.ugeducation.ucla.edu/wp-content/uploads/dynamic_avia/enfold_child.css?ver=6ac6bfaabe69c' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-custom-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/css/custom.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-style-css' href='https://www.ugeducation.ucla.edu/wp-content/themes/enfold-child/style.css?ver=5.6.8' type='text/css' media='all' />
+<link rel='stylesheet' id='avia-single-post-1170-css' href='https://www.ugeducation.ucla.edu/wp-content/uploads/dynamic_avia/avia_posts_css/post-1170.css?ver=ver-1791410936' type='text/css' media='all' />
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/jquery.min.js?ver=3.7.0' id='jquery-core-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1' id='jquery-migrate-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/core.min.js?ver=1.13.2' id='jquery-ui-core-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/mouse.min.js?ver=1.13.2' id='jquery-ui-mouse-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/sortable.min.js?ver=1.13.2' id='jquery-ui-sortable-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.13.2' id='jquery-ui-datepicker-js'></script>
+<script id="jquery-ui-datepicker-js-after" type="text/javascript">
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":1,"isRTL":false});});
+</script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/resizable.min.js?ver=1.13.2' id='jquery-ui-resizable-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/draggable.min.js?ver=1.13.2' id='jquery-ui-draggable-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/controlgroup.min.js?ver=1.13.2' id='jquery-ui-controlgroup-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/checkboxradio.min.js?ver=1.13.2' id='jquery-ui-checkboxradio-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/button.min.js?ver=1.13.2' id='jquery-ui-button-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/jquery/ui/dialog.min.js?ver=1.13.2' id='jquery-ui-dialog-js'></script>
+<script type='text/javascript' id='events-manager-js-extra'>
+/* <![CDATA[ */
+var EM = {"ajaxurl":"https:\/\/www.ugeducation.ucla.edu\/wp-admin\/admin-ajax.php","locationajaxurl":"https:\/\/www.ugeducation.ucla.edu\/wp-admin\/admin-ajax.php?action=locations_search","firstDay":"1","locale":"en","dateFormat":"yy-mm-dd","ui_css":"https:\/\/www.ugeducation.ucla.edu\/wp-content\/plugins\/events-manager\/includes\/css\/jquery-ui\/build.min.css","show24hours":"0","is_ssl":"1","autocomplete_limit":"10","calendar":{"breakpoints":{"small":560,"medium":908,"large":false}},"phone":"","datepicker":{"format":"Y-m-d"},"search":{"breakpoints":{"small":650,"medium":850,"full":false}},"url":"https:\/\/www.ugeducation.ucla.edu\/wp-content\/plugins\/events-manager","txt_search":"Search","txt_searching":"Searching...","txt_loading":"Loading...","event_detach_warning":"Are you sure you want to detach this event? By doing so, this event will be independent of the recurring set of events.","delete_recurrence_warning":"Are you sure you want to delete all recurrences of this event? All events will be moved to trash."};
+/* ]]> */
+</script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/plugins/events-manager/includes/js/events-manager.js?ver=6.5.2' id='events-manager-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-includes/js/dist/vendor/moment.min.js?ver=2.29.4' id='moment-js'></script>
+<script id="moment-js-after" type="text/javascript">
+moment.updateLocale( 'en_US', {"months":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthsShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"weekdays":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"weekdaysShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"week":{"dow":1},"longDateFormat":{"LT":"g:i a","LTS":null,"L":null,"LL":"F j, Y","LLL":"F j, Y g:i a","LLLL":null}} );
+</script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/plugins/events-manager//includes/external/chartjs/chart.umd.min.js?ver=6.5.2' id='chart-js-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-js.js?ver=5.6.8' id='avia-js-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-compat.js?ver=5.6.8' id='avia-compat-js'></script>
+<link rel="https://api.w.org/" href="https://www.ugeducation.ucla.edu/wp-json/" /><link rel="alternate" type="application/json" href="https://www.ugeducation.ucla.edu/wp-json/wp/v2/pages/1170" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.ugeducation.ucla.edu/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 6.3.15" />
+<link rel='shortlink' href='https://www.ugeducation.ucla.edu/?p=1170' />
+<link rel="alternate" type="application/json+oembed" href="https://www.ugeducation.ucla.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ugeducation.ucla.edu%2Fdeans-office%2Fundergraduate-profile%2F" />
+<link rel="alternate" type="text/xml+oembed" href="https://www.ugeducation.ucla.edu/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.ugeducation.ucla.edu%2Fdeans-office%2Fundergraduate-profile%2F&#038;format=xml" />
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WM2GGE7J6E"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WM2GGE7J6E');
+</script>
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="alternate" type="application/rss+xml" title="UCLA Undergraduate Education RSS2 Feed" href="https://www.ugeducation.ucla.edu/feed/" />
+<link rel="pingback" href="https://www.ugeducation.ucla.edu/xmlrpc.php" />
+
+<style type='text/css' media='screen'>
+ #top #header_main > .container, #top #header_main > .container .main_menu  .av-main-nav > li > a, #top #header_main #menu-item-shop .cart_dropdown_link{ height:100px; line-height: 100px; }
+ .html_top_nav_header .av-logo-container{ height:100px;  }
+ .html_header_top.html_header_sticky #top #wrap_all #main{ padding-top:182px; } 
+</style>
+<!--[if lt IE 9]><script src="https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/html5shiv.js"></script><![endif]-->
+
+<style type="text/css">
+		@font-face {font-family: 'entypo-fontello'; font-weight: normal; font-style: normal; font-display: auto;
+		src: url('https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff2') format('woff2'),
+		url('https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.woff') format('woff'),
+		url('https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.ttf') format('truetype'),
+		url('https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.svg#entypo-fontello') format('svg'),
+		url('https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.eot'),
+		url('https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-template-builder/assets/fonts/entypo-fontello.eot?#iefix') format('embedded-opentype');
+		} #top .avia-font-entypo-fontello, body .avia-font-entypo-fontello, html body [data-av_iconfont='entypo-fontello']:before{ font-family: 'entypo-fontello'; }
+		</style>
+
+<!--
+Debugging Info for Theme support: 
+
+Theme: Enfold
+Version: 5.6.8
+Installed: enfold
+AviaFramework Version: 5.6
+AviaBuilder Version: 5.3
+aviaElementManager Version: 1.0.1
+- - - - - - - - - - -
+ChildTheme: Enfold Child
+ChildTheme Version: 1.0.0
+ChildTheme Installed: enfold
+
+- - - - - - - - - - -
+ML:-1-PU:27-PLA:11
+WP:6.3.15
+Compress: CSS:disabled - JS:disabled
+Updates: disabled
+PLAu:10
+-->
+</head>
+
+<body id="top" class="page-template-default page page-id-1170 page-child parent-pageid-28 stretched rtl_columns av-curtain-numeric helvetica-websave helvetica  avia-responsive-images-support" itemscope="itemscope" itemtype="https://schema.org/WebPage" >
+
+	
+	<div id='wrap_all'>
+
+	
+<header id='header' class='all_colors header_color light_bg_color  av_header_top av_logo_left av_bottom_nav_header av_menu_left av_custom av_header_sticky_disabled av_header_shrinking_disabled av_header_stretch_disabled av_mobile_menu_tablet av_header_searchicon av_header_unstick_top_disabled av_header_border_disabled' data-av_shrink_factor='50' role="banner" itemscope="itemscope" itemtype="https://schema.org/WPHeader" >
+
+		<div id='header_meta' class='container_wrap container_wrap_meta  av_phone_active_right av_extra_header_active av_entry_id_1170'>
+
+			      <div class='container'>
+			      <div class='phone-info '><div><a href="https://giveto.ucla.edu/school/college-of-letters-and-science/" target="_blank"><img alt="Give Now" style="width: 150px; position:absolute; top: 0; right: 0; z-index: 9999" src="https://www.ugeducation.ucla.edu/wp-content/uploads/2026/07/GiveNowButton-BG_2x.png"></a></div></div>			      </div>
+		</div>
+
+		<div  id='header_main' class='container_wrap container_wrap_logo'>
+
+        <div class='container av-logo-container'><div class='inner-container'><span class='logo avia-standard-logo'><a href='https://www.ugeducation.ucla.edu/' class='' aria-label='Uxd_Blk_UndergradEdu_A_crop' title='Uxd_Blk_UndergradEdu_A_crop'><img src="https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop.png" srcset="https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop.png 1504w, https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop-500x91.png 500w, https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop-1030x188.png 1030w, https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop-768x140.png 768w, https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop-1500x273.png 1500w, https://www.ugeducation.ucla.edu/wp-content/uploads/2023/12/Uxd_Blk_UndergradEdu_A_crop-705x128.png 705w" sizes="(max-width: 1504px) 100vw, 1504px" height="100" width="300" alt='UCLA Undergraduate Education' title='Uxd_Blk_UndergradEdu_A_crop' /></a></span></div></div><div id='header_main_alternate' class='container_wrap'><div class='container'><nav class='main_menu' data-selectname='Select a page'  role="navigation" itemscope="itemscope" itemtype="https://schema.org/SiteNavigationElement" ><div class="avia-menu av-main-nav-wrap"><ul role="menu" class="menu av-main-nav" id="avia-menu"><li role="menuitem" id="menu-item-43" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-top-level menu-item-top-level-1"><a href="#" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">I&#8217;m a&#8230;</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-45" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/im-a/student/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Student</span></a></li>
+	<li role="menuitem" id="menu-item-51" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/im-a/faculty-and-staff/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Faculty and Staff</span></a></li>
+	<li role="menuitem" id="menu-item-55" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/im-a/friend-and-donor/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Friend and Donor</span></a></li>
+</ul>
+</li>
+<li role="menuitem" id="menu-item-59" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-top-level menu-item-top-level-2"><a href="#" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Academics</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-77" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/academic-programs/academic-courses/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Academic Programs</span></a></li>
+	<li role="menuitem" id="menu-item-76" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/academic-programs/academic-majors/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Majors</span></a></li>
+	<li role="menuitem" id="menu-item-75" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/academic-programs/academic-minors/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Minors</span></a></li>
+	<li role="menuitem" id="menu-item-474" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/academic-programs/undergraduate-research/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Undergraduate Research</span></a></li>
+	<li role="menuitem" id="menu-item-3933" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/tassels-to-the-left/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Tassels to the Left</span></a></li>
+</ul>
+</li>
+<li role="menuitem" id="menu-item-60" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-top-level menu-item-top-level-3"><a href="#" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Services &#038; Mentorship</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-93" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/academic-counseling/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Academic Counseling and Support</span></a></li>
+	<li role="menuitem" id="menu-item-92" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/community-college-programs/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Community College Programs</span></a></li>
+	<li role="menuitem" id="menu-item-90" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/scholarship-resources/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Scholarships and Scholar Enrichment</span></a></li>
+	<li role="menuitem" id="menu-item-371" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/new-student-transition-programs/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">New Student Programs</span></a></li>
+</ul>
+</li>
+<li role="menuitem" id="menu-item-61" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-top-level menu-item-top-level-4"><a href="#" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Dean&#8217;s Office</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-97" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/deans-office/about/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">About</span></a></li>
+	<li role="menuitem" id="menu-item-1757" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/deans-office/contact/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Contact</span></a></li>
+	<li role="menuitem" id="menu-item-473" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/deans-office/division-units/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Division Units</span></a></li>
+	<li role="menuitem" id="menu-item-346" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/deans-office/diversity/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Diversity</span></a></li>
+	<li role="menuitem" id="menu-item-1239" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-1170 current_page_item"><a href="https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Undergraduate Profile</span></a></li>
+	<li role="menuitem" id="menu-item-62" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children"><a href="#" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">FAQs</span></a>
+	<ul class="sub-menu">
+		<li role="menuitem" id="menu-item-126" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/faqs/faqs-for-students/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">FAQs for Students</span></a></li>
+		<li role="menuitem" id="menu-item-127" class="menu-item menu-item-type-post_type menu-item-object-page"><a href="https://www.ugeducation.ucla.edu/faqs/faqs-for-faculty/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">FAQs for Faculty</span></a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li role="menuitem" id="menu-item-1843" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-mega-parent  menu-item-top-level menu-item-top-level-5"><a href="#" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Centers &#038; Institutes</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+<div class='avia_mega_div avia_mega2 six units'>
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-1846" class="menu-item menu-item-type-custom menu-item-object-custom avia_mega_menu_columns_2 three units  avia_mega_menu_columns_first"><span class='mega_menu_title heading-color av-special-font'><a href='https://latinxsuccess.ucla.edu/'>Latinx Success Center</a></span></li>
+	<li role="menuitem" id="menu-item-519" class="menu-item menu-item-type-custom menu-item-object-custom avia_mega_menu_columns_2 three units avia_mega_menu_columns_last"><span class='mega_menu_title heading-color av-special-font'><a href='https://rothmanfoodinstitute.ucla.edu/'>Rothman Family Institute for Food Studies</a></span></li>
+</ul>
+
+</div>
+</li>
+<li role="menuitem" id="menu-item-2256" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-top-level menu-item-top-level-6"><a href="https://www.ugeducation.ucla.edu/deans-office/our-stories/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">UCLA Student Stories</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a></li>
+<li role="menuitem" id="menu-item-352" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-mega-parent  menu-item-top-level menu-item-top-level-7"><a href="https://www.ugeducation.ucla.edu/summer-sessions-and-study-abroad/summer-sessions/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Summer Sessions</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a></li>
+<li role="menuitem" id="menu-item-104" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-mega-parent  menu-item-top-level menu-item-top-level-8"><a href="https://www.ugeducation.ucla.edu/summer-sessions-and-study-abroad/study-abroad/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Study Abroad</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a></li>
+<li role="menuitem" id="menu-item-64" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-top-level menu-item-top-level-9"><a href="https://www.ugeducation.ucla.edu/news/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">News</span><span class="avia-menu-fx"><span class="avia-arrow-wrap"><span class="avia-arrow"></span></span></span></a>
+
+
+<ul class="sub-menu">
+	<li role="menuitem" id="menu-item-1109" class="menu-item menu-item-type-post_type_archive menu-item-object-event"><a href="https://www.ugeducation.ucla.edu/events/" itemprop="url" tabindex="0"><span class="avia-bullet"></span><span class="avia-menu-text">Events</span></a></li>
+</ul>
+</li>
+<li id="menu-item-search" class="noMobile menu-item menu-item-search-dropdown menu-item-avia-special" role="menuitem"><a aria-label="Search" href="?s=" rel="nofollow" data-avia-search-tooltip="
+
+&lt;form role=&quot;search&quot; action=&quot;https://www.ugeducation.ucla.edu/&quot; id=&quot;searchform&quot; method=&quot;get&quot; class=&quot;&quot;&gt;
+	&lt;div&gt;
+		&lt;input type=&quot;submit&quot; value=&quot;&quot; id=&quot;searchsubmit&quot; class=&quot;button avia-font-entypo-fontello&quot; /&gt;
+		&lt;input type=&quot;text&quot; id=&quot;s&quot; name=&quot;s&quot; value=&quot;&quot; placeholder=&#039;Search&#039; /&gt;
+			&lt;/div&gt;
+&lt;/form&gt;
+" aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello'><span class="avia_hidden_link_text">Search</span></a></li><li class="av-burger-menu-main menu-item-avia-special " role="menuitem">
+	        			<a href="#" aria-label="Menu" aria-hidden="false">
+							<span class="av-hamburger av-hamburger--spin av-js-hamburger">
+								<span class="av-hamburger-box">
+						          <span class="av-hamburger-inner"></span>
+						          <strong>Menu</strong>
+								</span>
+							</span>
+							<span class="avia_hidden_link_text">Menu</span>
+						</a>
+	        		   </li></ul></div></nav></div> </div> 
+		<!-- end container_wrap-->
+		</div>
+<div class="header_bg"></div>
+<!-- end header -->
+</header>
+
+	<div id='main' class='all_colors' data-scroll-offset='0'>
+
+	<div id='full_slider_1'  class='avia-fullwidth-slider main_color avia-shadow   avia-builder-el-0  el_before_av_heading  avia-builder-el-first   container_wrap sidebar_right'  ><div  class='avia-slideshow av-m1vby2g2-c57bec61b76cdfe2eea6fe386beb9c50 avia-slideshow-featured av_slideshow_full avia-slide-slider av-slideshow-ui av-control-default av-slideshow-manual av-loop-once av-loop-manual-endless av-default-height-applied   avia-slideshow-1' data-slideshow-options="{&quot;animation&quot;:&quot;slide&quot;,&quot;autoplay&quot;:false,&quot;loop_autoplay&quot;:&quot;once&quot;,&quot;interval&quot;:5,&quot;loop_manual&quot;:&quot;manual-endless&quot;,&quot;autoplay_stopper&quot;:false,&quot;noNavigation&quot;:false,&quot;bg_slider&quot;:false,&quot;keep_padding&quot;:false,&quot;hoverpause&quot;:false,&quot;show_slide_delay&quot;:0}"  itemprop="image" itemscope="itemscope" itemtype="https://schema.org/ImageObject" ><ul class='avia-slideshow-inner ' style='padding-bottom: 36.752136752137%;'><li  class='avia-slideshow-slide av-m1vby2g2-c57bec61b76cdfe2eea6fe386beb9c50__0  av-single-slide slide-1 slide-odd'><div data-rel='slideshow-1' class='avia-slide-wrap '   ><img decoding="async" fetchpriority="high" class="wp-image-885 avia-img-lazy-loading-not-885"  src="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/06/Commencement_Profiles_hero-1170x430.png" width="1170" height="430" title='Commencement_Profiles_hero' alt=''  itemprop="thumbnailUrl"   /></div></li></ul></div></div><div id='after_full_slider_1'  class='main_color av_default_container_wrap container_wrap sidebar_right'  ><div class='container av-section-cont-open' ><div class='template-page content  av-content-small alpha units'><div class='post-entry post-entry-type-page post-entry-1170'><div class='entry-content-wrapper clearfix'>
+<div  class='av-special-heading av-m1vb448y-be569619c3d3aa2f517c2099c4e582cd av-special-heading-h1 custom-color-heading  avia-builder-el-1  el_after_av_slideshow_full  el_before_av_textblock  avia-builder-el-first '><h1 class='av-special-heading-tag'  itemprop="headline"  >Undergraduate Profile</h1><div class="special-heading-border"><div class="special-heading-inner-border"></div></div></div>
+<section  class='av_textblock_section av-m1vb5dmb-da42b14e249b86dc21d7b226b7c9e702 '   itemscope="itemscope" itemtype="https://schema.org/CreativeWork" ><div class='avia_textblock'  itemprop="text" ><p>The Undergraduate Profile provides information about the undergraduate population at UCLA. In addition to admissions, enrollment, and graduation statistics, the profile describes popular majors, student activities outside the classroom, research opportunities, cost, and financial aid. <br class="avia-permanent-lb" /><br class="avia-permanent-lb" /></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2026/07/UndergradProfile2025-2026_final.pdf">Undergraduate Profile 2025-26</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2025/01/UndergradProfile2024-2025_FINAL.pdf" target="_blank" rel="noopener">Undergraduate Profile 2024-25</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/11/UndergraduateProfile2023-2024.pdf" target="_blank" rel="noopener">Undergraduate Profile 2023-24</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2022-23.pdf" target="_blank" rel="noopener">Undergraduate Profile 2022-23</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2021-22.pdf" target="_blank" rel="noopener">Undergraduate Profile 2021-22</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2020-21.pdf" target="_blank" rel="noopener">Undergraduate Profile 2020-21</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2019-20.pdf" target="_blank" rel="noopener">Undergraduate Profile 2019-20</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2018-19.pdf" target="_blank" rel="noopener">Undergraduate Profile 2018-19</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2017-18.pdf" target="_blank" rel="noopener">Undergraduate Profile 2017-18</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2016-17.pdf" target="_blank" rel="noopener">Undergraduate Profile 2016-17</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2015-16.pdf" target="_blank" rel="noopener">Undergraduate Profile 2015-16</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2014-15.pdf" target="_blank" rel="noopener">Undergraduate Profile 2014-15</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2013-14.pdf" target="_blank" rel="noopener">Undergraduate Profile 2013-14</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2012-13.pdf" target="_blank" rel="noopener">Undergraduate Profile 2012-13</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2011-12.pdf" target="_blank" rel="noopener">Undergraduate Profile 2011-12</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2010-11.pdf" target="_blank" rel="noopener">Undergraduate Profile 2010-11</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-2009_10.pdf" target="_blank" rel="noopener">Undergraduate Profile 2009-10</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-Fall-2008.pdf" target="_blank" rel="noopener">Undergraduate Profile Fall 2008</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-Fall-2007.pdf" target="_blank" rel="noopener">Undergraduate Profile Fall 2007</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-Fall-2006.pdf" target="_blank" rel="noopener">Undergraduate Profile Fall 2006</a></p>
+<p><a href="https://www.ugeducation.ucla.edu/wp-content/uploads/2024/10/Undergraduate-Profile-Fall-2005.pdf">Undergraduate Profile Fall 2005</a></p>
+</div></section>
+</div></div></div><!-- close content main div --> <!-- section close by builder template --><aside class='sidebar sidebar_right smartphones_sidebar_active alpha units'  role="complementary" itemscope="itemscope" itemtype="https://schema.org/WPSideBar" ><div class='inner_sidebar extralight-border'><nav class='widget widget_nav_menu widget_nav_hide_child'><ul class='nested_nav'><li class="page_item page-item-94"><a href="https://www.ugeducation.ucla.edu/deans-office/about/">About</a></li>
+<li class="page_item page-item-1708"><a href="https://www.ugeducation.ucla.edu/deans-office/contact/">Contact</a></li>
+<li class="page_item page-item-343"><a href="https://www.ugeducation.ucla.edu/deans-office/diversity/">Diversity</a></li>
+<li class="page_item page-item-430"><a href="https://www.ugeducation.ucla.edu/deans-office/division-units/">Division Units</a></li>
+<li class="page_item page-item-1493"><a href="https://www.ugeducation.ucla.edu/deans-office/our-stories/">UCLA Student Stories</a></li>
+<li class="page_item page-item-1170 current_page_item"><a href="https://www.ugeducation.ucla.edu/deans-office/undergraduate-profile/" aria-current="page">Undergraduate Profile</a></li>
+</ul></nav></div></aside>		</div><!--end builder template--></div><!-- close default .container_wrap element -->				<div class='container_wrap footer_color' id='footer'>
+
+					<div class='container'>
+
+						<div class='flex_column av_one_half  first el_before_av_one_half'><section id="block-5" class="widget clearfix widget_block"><a href="http://www.ucla.edu">UCLA.edu</a><br /> 
+<br />
+DIVISION OF UNDERGRADUATE EDUCATION<span class="seperator extralight-border"></span></section></div><div class='flex_column av_one_half  el_after_av_one_half el_before_av_one_half '><section id="custom_html-2" class="widget_text widget clearfix widget_custom_html"><div class="textwidget custom-html-widget">&nbsp;</div><span class="seperator extralight-border"></span></section></div>
+					</div>
+
+				<!-- ####### END FOOTER CONTAINER ####### -->
+				</div>
+
+	
+
+	
+				<footer class='container_wrap socket_color' id='socket'  role="contentinfo" itemscope="itemscope" itemtype="https://schema.org/WPFooter" >
+                    <div class='container'>
+
+                        <span class='copyright'></span>
+
+                        <ul class='noLightbox social_bookmarks icon_count_5'><li class='social_bookmarks_facebook av-social-link-facebook social_icon_1'><a target="_blank" aria-label="Link to Facebook" href='https://facebook.com/uclacollege' aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello' title='Facebook' rel="noopener"><span class='avia_hidden_link_text'>Facebook</span></a></li><li class='social_bookmarks_twitter av-social-link-twitter social_icon_2'><a target="_blank" aria-label="Link to Twitter" href='https://twitter.com/uclacollege' aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello' title='Twitter' rel="noopener"><span class='avia_hidden_link_text'>Twitter</span></a></li><li class='social_bookmarks_linkedin av-social-link-linkedin social_icon_3'><a target="_blank" aria-label="Link to LinkedIn" href='https://www.linkedin.com/school/uclacollege/' aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello' title='LinkedIn' rel="noopener"><span class='avia_hidden_link_text'>LinkedIn</span></a></li><li class='social_bookmarks_instagram av-social-link-instagram social_icon_4'><a target="_blank" aria-label="Link to Instagram" href='https://www.instagram.com/uclacollege/' aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello' title='Instagram' rel="noopener"><span class='avia_hidden_link_text'>Instagram</span></a></li><li class='social_bookmarks_youtube av-social-link-youtube social_icon_5'><a target="_blank" aria-label="Link to Youtube" href='http://youtube.com/uclacollege' aria-hidden='false' data-av_icon='' data-av_iconfont='entypo-fontello' title='Youtube' rel="noopener"><span class='avia_hidden_link_text'>Youtube</span></a></li></ul>
+                    </div>
+
+	            <!-- ####### END SOCKET CONTAINER ####### -->
+				</footer>
+
+
+					<!-- end main -->
+		</div>
+
+		<!-- end wrap_all --></div>
+
+<a href='#top' title='Scroll to top' id='scroll-top-link' aria-hidden='true' data-av_icon='' data-av_iconfont='entypo-fontello' tabindex='-1'><span class="avia_hidden_link_text">Scroll to top</span></a>
+
+<div id="fb-root"></div>
+
+
+ <script type='text/javascript'>
+ /* <![CDATA[ */  
+var avia_framework_globals = avia_framework_globals || {};
+    avia_framework_globals.frameworkUrl = 'https://www.ugeducation.ucla.edu/wp-content/themes/enfold/framework/';
+    avia_framework_globals.installedAt = 'https://www.ugeducation.ucla.edu/wp-content/themes/enfold/';
+    avia_framework_globals.ajaxurl = 'https://www.ugeducation.ucla.edu/wp-admin/admin-ajax.php';
+/* ]]> */ 
+</script>
+ 
+ <script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/waypoints/waypoints.min.js?ver=5.6.8' id='avia-waypoints-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia.js?ver=5.6.8' id='avia-default-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/shortcodes.js?ver=5.6.8' id='avia-shortcodes-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow/slideshow.js?ver=5.6.8' id='avia-module-slideshow-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery/gallery.js?ver=5.6.8' id='avia-module-gallery-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/gallery_horizontal/gallery_horizontal.js?ver=5.6.8' id='avia-module-gallery-hor-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/iconlist/iconlist.js?ver=5.6.8' id='avia-module-iconlist-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/portfolio/isotope.min.js?ver=5.6.8' id='avia-module-isotope-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/masonry_entries/masonry_entries.js?ver=5.6.8' id='avia-module-masonry-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow_fullscreen/slideshow_fullscreen.js?ver=5.6.8' id='avia-module-slideshow-fullscreen-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/slideshow/slideshow-video.js?ver=5.6.8' id='avia-module-slideshow-video-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/tabs/tabs.js?ver=5.6.8' id='avia-module-tabs-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/testimonials/testimonials.js?ver=5.6.8' id='avia-module-testimonials-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/toggles/toggles.js?ver=5.6.8' id='avia-module-toggles-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-templatebuilder/avia-shortcodes/video/video.js?ver=5.6.8' id='avia-module-video-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-hamburger-menu.js?ver=5.6.8' id='avia-hamburger-menu-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-parallax.js?ver=5.6.8' id='avia-parallax-support-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-fold-unfold.js?ver=5.6.8' id='avia-fold-unfold-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/aviapopup/jquery.magnific-popup.min.js?ver=5.6.8' id='avia-popup-js-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-lightbox.js?ver=5.6.8' id='avia-lightbox-activation-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-megamenu.js?ver=5.6.8' id='avia-megamenu-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-footer-effects.js?ver=5.6.8' id='avia-footer-effects-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/js/avia-snippet-widget.js?ver=5.6.8' id='avia-widget-js-js'></script>
+<script type='text/javascript' src='https://www.ugeducation.ucla.edu/wp-content/themes/enfold/config-gutenberg/js/avia_blocks_front.js?ver=5.6.8' id='avia_blocks_front_script-js'></script>
+</body>
+</html>

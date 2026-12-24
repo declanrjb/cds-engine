@@ -1,0 +1,644 @@
+<!DOCTYPE HTML><html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta http-equiv="x-ua-compatible" content="ie=edge">
+      <title>FAMU Fact Books</title>
+      <link rel="canonical" href="https://www.famu.edu/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/index.php">
+      <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+      <meta name="Keywords" content="FAMU Fact Books">
+      
+<link rel="stylesheet" href="https://famuwebsiteassets.omniweb.cloud/_resources/css/main.css"/>
+<link rel="stylesheet" href="https://famuwebsiteassets.omniweb.cloud/_resources/css/ou-global-styles.css"/>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="apple-touch-icon" sizes="180x180" href="/_resources/assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/_resources/assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/_resources/assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="/_resources/assets/favicon/site.webmanifest">
+<link rel="mask-icon" href="/_resources/assets/favicon/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="shortcut icon" href="/_resources/assets/favicon/favicon.ico">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-config" content="/_resources/assets/favicon/browserconfig.xml">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" href="/_resources/css/main.css">
+<!-- OmniUpdate developer stylesheet -->
+<link rel="stylesheet" href="/_resources/css/omniupdate.css">
+<!-- Custom CMS stylesheet -->
+<link rel="stylesheet" href="/_resources/css/custom.css">
+
+
+<!-- ####### Code Added by FAMU - Greg's Code ####### -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-1178374-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-1178374-1');
+</script>
+
+<!-- Google Tag Manager by GSS -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TB68GD4W');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Mobi - Campus Visits -->
+<script data-mobi-subdomain="famu" data-mobi-hide-default-button async src="https://mobi.visitdays.com/assets/snippet/assets/main.bundle.js"></script><!--
+<div id="gs-top-desktop-nav" role="navigation">
+	<div>
+		<ul>
+			<li><a href="https://admissions.famu.edu/index.php">Apply</a></li>
+			<li><a href="https://www.famu.edu/students/new-student-orientation/campus-visits.php">Visit</a></li>
+			<li><a href="https://engage.famu.edu/g/donate" target="_blank" rel="noopener">Give</a></li>
+		</ul>
+	</div>
+</div>
+-->
+
+<nav id="gs-top-desktop-nav" aria-label="Top navigation">
+  <ul>
+    <li><a href="https://admissions.famu.edu/index.php">Apply</a></li>
+	<li><a href="https://www.famu.edu/students/new-student-orientation/campus-visits.php">Visit</a></li>
+	<li><a href="https://engage.famu.edu/g/donate" target="_blank" rel="noopener">Give</a></li>
+  </ul>
+</nav>
+<link href="https://websiteassets.famu.edu/ou-alerts/alerts-config.alerts.css?v=2.1-20260908132118" rel="stylesheet"></head>
+   <body>
+
+<!-- Google Tag Manager (noscript) by GSS -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TB68GD4W"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->      <div class="wrapper footer-no-border"><header role="banner" class="header"><a href="#main" class="skip-link visually-hidden">Skip to content</a><div class="logo"><a href="https://www.famu.edu/index.php"><img xmlns:ouc="http://omniupdate.com/XSL/Variables" src="https://www.famu.edu/_resources/assets/img/logo.svg" alt="FAMU FLORIDA AGRICULTURAL AND MECHANICAL UNIVERSITY"><div class="logo__hover">
+            <div class="logo__contain"><img src="https://www.famu.edu/_resources/assets/img/logo-hover.svg" alt="FAMU" class="logo-hover"></div>
+         </div><img src="https://www.famu.edu/_resources/assets/img/logo-mobile.png" alt="FAMU" class="mobile-logo"></a></div>
+   <div class="header-holder">
+      <div class="header-block">
+         <div class="burger-holder" role="navigation"><button type="button" class="burger-opener" aria-label="Menu" aria-expanded="false">burger opener</button></div>
+         <div class="nav-controls">
+            <div role="navigation"><button type="button" class="nav-opener" aria-label="Menu" aria-expanded="false">Menu</button></div>
+            <div role="search"><button type="button" class="search-opener" aria-expanded="false">Search</button></div>
+         </div>
+         <div class="nav-block" aria-hidden="true">
+            <div class="nav-block__holder"><button type="button" class="nav-close">nav close</button><div class="container">
+                  <div class="nav-box">
+                     <div class="main-nav">
+                        <form action="https://www.famu.edu/search/index.php" class="search-form" role="search"><label class="sr-only" for="nav-search">search</label><input type="search" name="q" id="nav-search" placeholder="SEARCH"><button type="submit">submit</button></form>
+                        <div class="main-nav__holder">
+                           <ul class="nav-accordion">
+                              <li class="nav-accordion__item"><button type="button" class="nav-accordion__opener" aria-expanded="false">opener</button><a href="https://www.famu.edu/academics/index.php" class="nav-accordion__title"><span>Academics</span></a><div class="slide" aria-hidden="true">
+                                    <div class="list-holder">
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/administration/academic-affairs/index.php">Academic Affairs</a></li>
+                                          <li><a href="https://www.famu.edu/academics/colleges-and-schools/index.php">Colleges and Schools</a></li>
+                                          <li><a href="https://www.famu.edu/students/commencement/index.php">Commencement</a></li>
+                                          <li><a href="https://www.famu.edu/academics/continuing-education-and-professional-development/index.php">Continuing Education and Professional Development</a></li>
+                                          <li><a href="https://catalog.famu.edu" target="_blank" rel="noopener">Course Catalog</a></li>
+                                          <li><a href="https://www.famu.edu/academics/famu-online/index.php">FAMU Online!</a></li>
+                                       </ul>
+                                       <ul>
+                                          <li><a href="https://graduateschool.famu.edu/index.php">Graduate Studies and Research</a></li>
+                                          <li><a href="https://library.famu.edu/">Libraries</a></li>
+                                          <li><a href="https://www.famu.edu/academics/registrars-office/index.php">Registrar's Office</a></li>
+                                          <li><a href="https://www.famu.edu/students/international-education-and-development/index.php">Study Abroad</a></li>
+                                          <li><a href="https://www.famu.edu/academics/test-service-bureau/index.php">Test Service Bureau</a></li>
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </li>
+                              <li class="nav-accordion__item"><button type="button" class="nav-accordion__opener" aria-expanded="false">opener</button><a href="https://admissions.famu.edu/index.php" class="nav-accordion__title"><span>Admissions + Aid</span></a><div class="slide" aria-hidden="true">
+                                    <div class="list-holder">
+                                       <ul>
+                                          <li><a href="https://admissions.famu.edu/apply-now.php">Apply Now</a></li>
+                                          <li><a href="https://admissions.famu.edu/index.php">Admissions</a></li>
+                                          <li><a href="https://www.famu.edu/students/office-of-financial-aid/index.php">Financial Aid</a></li>
+                                       </ul>
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/academics/transfer-academic-support-services/index.php">Ignite Transfer Program</a></li>
+                                          <li><a href="https://www.famu.edu/students/new-student-orientation/campus-visits.php">Schedule a Tour</a></li>
+                                          <li><a href="https://www.famu.edu/students/scholarships/index.php">Scholarships</a></li>
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </li>
+                              <li class="nav-accordion__item"><button type="button" class="nav-accordion__opener" aria-expanded="false">opener</button><a href="https://www.famu.edu/students/index.php" class="nav-accordion__title"><span>Student Life</span></a><div class="slide" aria-hidden="true">
+                                    <div class="list-holder">
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/students/commencement/index.php">Commencement</a></li>
+                                          <li><a href="https://www.famu.edu/administration/division-of-finance-and-administration/business-and-auxiliary-services/diningservices.php">Dining Services</a></li>
+                                          <li><a href="https://www.famu.edu/students/office-of-financial-aid/index.php">Financial Aid</a></li>
+                                          <li><a href="https://www.famu.edu/students/student-resources/health-and-wellbeing/health-services/index.php">Health Services</a></li>
+                                          <li><a href="https://www.famu.edu/academics/undergraduate-academics/honors-program/index.php">Honors Program</a></li>
+                                       </ul>
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/students/living-on-campus/housing/index.php">Housing</a></li>
+                                          <li><a href="https://cssah.famu.edu/departments-and-centers/marching-100/index.php">Marching 100</a></li>
+                                          <li><a href="https://www.famu.edu/academics/registrars-office/index.php">Registrar's Office</a></li>
+                                          <li><a href="https://www.famu.edu/students/student-financial-services/index.php">Student Accounts</a></li>
+                                          <li><a href="https://www.famu.edu/students/student-activities/index.php">Student Activities</a></li>
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </li>
+                              <li class="nav-accordion__item"><button type="button" class="nav-accordion__opener" aria-expanded="false">opener</button><a href="https://www.famu.edu/administration/index.php" class="nav-accordion__title"><span>Administration</span></a><div class="slide" aria-hidden="true">
+                                    <div class="list-holder">
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/about-famu/leadership/board-of-trustees/index.php">Board of Trustees</a></li>
+                                          <li><a href="https://www.famu.edu/about-famu/leadership/office-of-the-president/index.php">Office of the President</a></li>
+                                          <li><a href="https://www.famu.edu/administration/chief-operating-officer/index.php">Chief Operating Officer</a></li>
+                                          <li><a href="https://www.famu.edu/administration/academic-affairs/index.php">Academic Affairs</a></li>
+                                          <li><a href="https://www.famu.edu/administration/audit/index.php">Audit</a></li>
+                                          <li><a href="https://www.famu.edu/administration/communications/index.php">Communications</a></li>
+                                          <li><a href="https://www.famu.edu/administration/faculty-senate/index.php">Faculty Senate</a></li>
+                                          <li><a href="https://www.famu.edu/administration/division-of-finance-and-administration/index.php">Finance and Administration</a></li>
+                                          <li><a href="https://www.famu.edu/administration/foundation/index.php">Foundation</a></li>
+                                          <li><a href="https://www.famu.edu/administration/government-relations/index.php">Government Relations</a></li>
+                                       </ul>
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/administration/campus-services/information-technology-services/index.php">Information Technology</a></li>
+                                          <li><a href="https://www.famu.edu/about-famu/leadership/division-of-legal-affairs/index.php">Legal Affairs</a></li>
+                                          <li><a href="https://www.famu.edu/administration/research/index.php">Research</a></li>
+                                          <li><a href="https://www.famu.edu/administration/sacs/index.php">SACS Accreditation</a></li>
+                                          <li><a href="https://www.famu.edu/administration/strategic-planning-analysis-and-institutional-effectiveness/index.php">Strategic Planning</a></li>
+                                          <li><a href="https://www.famu.edu/administration/division-of-student-affairs/index.php">Student Affairs</a></li>
+                                          <li><a href="https://www.famu.edu/administration/titleiii/index.php">Title III</a></li>
+                                          <li><a href="https://www.rattlersweb.com/" target="_blank" rel="noopener">United Faculty of Florida</a></li>
+                                          <li><a href="https://www.famu.edu/administration/university-advancement/index.php">University Advancement</a></li>
+                                          <li><a href="https://www.famu.edu/about-famu/policies-and-regulations/index.php"><span>University Policy Office</span></a></li>
+                                       </ul>
+                                    </div>
+                                 </div>
+                              </li>
+                              <li class="nav-accordion__item"><button type="button" class="nav-accordion__opener" aria-expanded="false">opener</button><a href="https://www.famu.edu/about-famu/index.php" class="nav-accordion__title"><span>About FAMU</span></a><div class="slide" aria-hidden="true">
+                                    <div class="list-holder">
+                                       <ul>
+                                          <li><a href="https://www.famu.edu/about-famu/history/index.php">History</a></li>
+                                          <li><a href="https://news.famu.edu/index.php">News</a></li>
+                                          <li><a href="https://calendar.famu.edu/" target="_blank" rel="noopener">Events</a></li>
+                                          <li><a href="https://www.famu.edu/about-famu/strategic-plan/index.php">Strategic Plan</a></li>
+                                       </ul>
+                                       <p>&nbsp;</p>
+                                    </div>
+                                 </div>
+                              </li>
+                           </ul>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+               <nav class="side-nav" role="navigation" aria-label="audience"><button type="button" aria-expanded="false">AT A GLANCE</button><span class="title">AT A GLANCE</span><ul aria-hidden="true">
+                     <li><a href="https://outlook.office365.com/mail/?realm=famu.edu&amp;vd=mymail" target="_blank" rel="noopener">FAMMail</a></li>
+                     <li><a href="https://www.famu.edu/administration/campus-services/information-technology-services/mfa/index.php" target="_blank" rel="noopener">iRattler</a></li>
+                     <li><a href="https://www.famu.edu/administration/campus-services/information-technology-services/workday/index.php">WorkDay</a></li>
+                     <li><a href="https://famu.instructure.com/" target="_blank" rel="noopener">Canvas</a></li>
+                     <li><a href="https://engage.famu.edu/g/donate" target="_blank" rel="noopener">Give</a></li>
+                     <li><a href="https://famu.campuslabs.com/engage/" target="_blank" rel="noopener">iStrike</a></li>
+                     <li><a href="https://www.famu.edu/administration/division-of-finance-and-administration/human-resources/index.php">Careers @ FAMU</a></li>
+                     <li><a href="https://www.famu.edu/info/directory/index.php">Directory</a></li>
+                     <li><a href="https://www.famu.edu/info/faculty-staff/index.php">Faculty</a></li>
+                     <li><a href="https://www.famu.edu/about-famu/alumni-affairs/index.php">Alumni</a></li>
+                     <li><a href="https://www.famuathletics.com" target="_blank" rel="noopener">Athletics</a></li>
+                     <li><a href="https://news.famu.edu/index.php" target="_blank" rel="noopener">News</a></li>
+                     <li><a href="https://calendar.famu.edu/" target="_blank" rel="noopener">Events</a></li>
+                     <li><a href="https://member.everbridge.net/1864226259861522/login" target="_blank" rel="noopener">Emergency Alerts</a></li>
+                     <li><a href="https://www.famu.edu/administration/compliance-and-ethics/titleix/index.php">Title IX</a></li>
+                     <li><a href="https://www.famu.edu/about-famu/policies-and-regulations/index.php">University Policies</a></li>
+                  </ul>
+               </nav>
+            </div>
+         </div>
+         <div class="search-popup"><button type="button" class="search-close">close</button><form action="https://www.famu.edu/search/index.php" class="search-form" role="search"><label class="sr-only" for="main-search">search</label><input type="search" name="q" id="main-search" placeholder="SEARCH"><button type="submit">submit</button></form>
+         </div>
+      </div>
+   </div>
+</header>         <main role="main" id="main" class="main">
+            <section class="hero-inner" style="background-image: url(/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/img/1920x1080_hero_lee_hall.jpg);">
+               <div class="container">
+                  <div class="text-block">
+                     <h1>Institutional Research &amp; Analytics</h1>
+                  </div>
+               </div>
+               <div class="breadcrumbs-wrapper">
+                  <div class="breadcrumbs">
+                     <div class="logo"><a href="/index.php"><img src="https://websiteassets.famu.edu/_resources/assets/img/logo-mobile.png" alt="FAMU"></a></div>
+                     <div class="container">
+                        <div class="breadcrumbs__holder"><button class="breadcrumbs__opener" aria-expanded="false" aria-label="Expand Breadcrumb">
+                              									
+                              								</button><nav class="breadcrumbs__list" aria-label="breadcrumbs" aria-hidden="true">
+                              <ul><li><a href="/">Home</a></li><li><a href="/administration/">Administration</a><!-- html:<li><a href="/administration/">Administration</a> --><ul><li><a href="/administration/academic-affairs/index.php">Academic Affairs</a></li>
+<li><a href="/administration/university-advancement/index.php">Advancement</a></li>
+<li><a href="/administration/audit/index.php">Audit</a></li>
+<li><a href="/about-famu/leadership/board-of-trustees/index.php">Board of Trustees</a></li>
+<li><a href="/administration/compliance-and-ethics/index.php">Compliance &amp; Ethics</a></li>
+<li><a href="/administration/chief-operating-officer/index.php">Chief Operating Officer</a></li>
+<li><a href="/administration/faculty-senate/index.php">Faculty Senate</a></li>
+<li><a href="/administration/division-of-finance-and-administration/index.php">Finance &amp; Administration</a></li>
+<li><a href="/administration/foundation/index.php">Foundation</a></li>
+<li><a href="/administration/government-relations/index.php">Government Relations</a></li>
+<li><a href="/administration/campus-services/information-technology-services/index.php">Information Technology Services</a></li>
+<li><a href="/students/international-education-and-development/index.php">International Education &amp; Development</a></li>
+<li><a href="/about-famu/leadership/division-of-legal-affairs/index.php">Legal Affairs</a></li>
+<li><a href="/about-famu/leadership/office-of-the-president/index.php">Office of the President</a></li>
+<li><a href="/administration/research/index.php">Research</a></li>
+<li><a href="/administration/sacs/index.php"><span>SACSCOC</span></a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/index.php">Strategic Planning Analysis &amp; Institutional Effectiveness</a></li>
+<li><a href="/administration/division-of-student-affairs/index.php">Student Affairs</a></li>
+<li><a href="/administration/titleiii/Funded.php">Title III</a></li>
+<li><a href="https://www.famu.edu/administration/undergraduate-research/index.php">Undergraduate Research</a></li></ul></li><li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/">Strategic Planning, Analysis & Institutional Effectiveness</a><!-- html:<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/">Strategic Planning, Analysis & Institutional Effectiveness</a> --><ul><!--<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/">Strategic Planning, Analysis and Institutional Effectiveness</a></li>-->
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/about-spaie/">About SPAIE</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-effectiveness/">Office of Institutional Effectiveness</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/university-assessment/">Office of University Assessment</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/">Office of Institutional Research &amp; Analytics</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-effectiveness/reports-and-publications/strategic-plan.php">Strategic Plans</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/data-and-dashboards.php">Data and Dashboards</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/fl-board-of-governors.php">FL Board of Governors</a></li>
+<li><a href="/administration/sacs/">FAMU SACSCOC</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/about-spaie/index.php">Contact Us</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/quickfacts.php">Quick Facts</a></li>
+<li><a title="Data Governance" href="/administration/strategic-planning-analysis-and-institutional-effectiveness/datagovernance.php">Data Governance</a></li></ul></li><li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/">Office Of Institutional Research</a><!-- html:<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/">Office Of Institutional Research</a> --><ul><li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/about_us_new/index.php">About Us</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/interactive_reporting/index.php">Dashboard </a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/index.php">Fact Books </a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/surveys/index.php">Surveys</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/student_infomation_new/index.php">Student Information</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/employee_information_new/index.php">Employee Information</a></li>
+<li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/index.php">Resources</a></li><li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/dataglossary.php">Data Glossary</a></li></ul></li><li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/index.php">FAMU Fact Books</a></li></ul>
+                           </nav>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </section>
+            <section class="wysiwyg">
+               <section class="section accordion">
+                  <div class="container">
+                     <div class="section__header accordion__header">
+                        <h2>FAMU Fact Books</h2>
+                     </div>
+                     <div class="section__intro accordion__intro">
+                        <p></p>
+                     </div>
+                     <div class="accordion__all"><button class="accordion__expand-all" aria-expanded="false">Expand All</button><button class="accordion__collapse-all js-disabled" disabled>Collapse All</button></div>
+                     <div class="accordion__items">
+                        <div class="accordion__item"><button class="accordion__toggle" aria-expanded="false">
+                              								Fact Book 2022-23<span class="accordion__icon"></span></button><div class="accordion__content">
+                              
+                              <ul>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/Admissions.pdf">Admissions</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/Enrollment.pdf">Enrollment</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/RetentionGraduation.pdf">Retention and Graduation Rates</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/DegreesAwarded.pdf">Degree Awarded</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/Employees.pdf">Employees</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/FinancialAid.pdf">Financial Aid</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/RevenueExpenditures.pdf">Revenues and Expenditures</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/Libraries.pdf">Libraries</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/22-23/ProgramInformation.pdf">Program Information</a></li>
+                                 </ul>
+                              <button class="accordion__top">Back to top</button></div>
+                        </div>
+                        <div class="accordion__item"><button class="accordion__toggle" aria-expanded="false">
+                              								Fact Book 2021-22<span class="accordion__icon"></span></button><div class="accordion__content">
+                              
+                              <ul>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/Admissions.pdf">Admissions</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/Enrollment.pdf">Enrollment</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/RetentionAndGradRates.pdf">Retention and Graduation Rates</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/DegreesAwarded.pdf">Degree Awarded</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/Employees.pdf">Employees</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/FinancialAid.pdf">Financial Aid</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/Revenue.pdf">Revenues and Expenditures</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/Libraries.pdf">Libraries</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/21-22/ProgramInformation.pdf">Program Information</a></li>
+                                 </ul>
+                              <button class="accordion__top">Back to top</button></div>
+                        </div>
+                        <div class="accordion__item"><button class="accordion__toggle" aria-expanded="false">
+                              								Fact Book 2020-21<span class="accordion__icon"></span></button><div class="accordion__content">
+                              
+                              <ul>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Admissions%20Data%202020-2021.pdf">Admissions</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Student%20Enrollment%202020-21.pdf">Student Enrollment</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Degrees%20Awarded%202020-21.pdf">Degree Awarded</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Financial%20Aid%202020-21.pdf">Financial Aid</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Employee%202020-21.pdf">Faculty &amp; Staff</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Academic%20Program%20Inventory%202020-21.pdf">Academic Program Inventory</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Sponsored%20Research%202020-21.pdf">Sponsored Research</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/Revenue%20and%20Expenditure%202020-21.pdf">Revenues and Expenditures</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/20-21/University%20Libraries%202020-21.pdf">University libraries</a></li>
+                                 </ul>
+                              <button class="accordion__top">Back to top</button></div>
+                        </div>
+                        <div class="accordion__item"><button class="accordion__toggle" aria-expanded="false">
+                              								Fact Book 2018-19<span class="accordion__icon"></span></button><div class="accordion__content">
+                              
+                              <ul>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Admissions%20Data%202018-2019.pdf">Admissions</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Student%20Enrollment%202018-19%20revised%20072519.pdf">Student Enrollment</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Degrees%20Awarded%202018-19.pdf">Degree Awarded</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Financial%20Aid%202018-19.pdf">Financial Aid</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Employee%202018-19.pdf">Faculty &amp; Staff</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Academic%20Program%20Inventory%202018-19.pdf">Academic Program Inventory</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Research%202018-19.pdf">Sponsored Research</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/Revenues%20and%20Exp%202018-19.pdf">Revenues and Expenditures</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/18-19/University%20Libraries%202018-19.pdf">University libraries</a></li>
+                                 </ul>
+                              <button class="accordion__top">Back to top</button></div>
+                        </div>
+                        <div class="accordion__item"><button class="accordion__toggle" aria-expanded="false">
+                              								Fact Book 2017-18<span class="accordion__icon"></span></button><div class="accordion__content">
+                              
+                              <ul>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Admissions%20Data%202017-2018.pdf">Admissions</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Student%20Enrollment%202017-18%20New.pdf">Student Enrollment</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Degrees%20Awarded%202017-18.pdf">Degree Awarded</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Financial%20Aid%202017-18.pdf">Financial Aid</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Employee%202017-18.pdf">Faculty &amp; Staff</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Academic%20Program%20Inventory%202017-18.pdf">Academic Program Inventory</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Research%202017-18.pdf">Sponsored Research</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/Revenues%20and%20Exp%202017-18.pdf">Revenues and Expenditures</a></li>
+                                 
+                                 <li><a href="/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/pdf/17-18/University%20Libraries%202017-18.pdf">University libraries</a></li>
+                                 </ul>
+                              <button class="accordion__top">Back to top</button></div>
+                        </div>
+                     </div>
+                  </div>
+               </section>
+               <!-- nested --><!--  -->
+               
+               <p>&nbsp;</p>
+               <!--  -->
+               
+               <p>&nbsp;</p>
+            </section>
+         </main>
+         <footer role="contentinfo" class="footer">
+   <div class="fab-container">
+      <div class="fab-container__holder">
+         <div class="fab-container__block">
+            <ul aria-hidden="true">
+               <li><a href="https://admissions.famu.edu/apply-now.php"><span>Apply</span></a></li>
+               <li><a href="https://www.famu.edu/students/new-student-orientation/campus-visits.php"><span>Visit</span></a></li>
+               <li><a href="https://engage.famu.edu/g/donate"><span>Give</span></a></li>
+            </ul><button type="button" aria-expanded="false">fab button</button></div>
+      </div>
+   </div>
+   <div class="contact-block"><button class="back-to-top">Back to Top</button><div class="logo-block">
+         <div class="logo"><a href=""><img xmlns:ouc="http://omniupdate.com/XSL/Variables" src="https://www.famu.edu/_resources/assets/img/logo-footer.svg" alt="FAMU"><div class="logo__hover">
+                  <div class="logo__contain"><img src="https://www.famu.edu/_resources/assets/img/logo-footer-hover.svg" alt="logo" class="logo-hover"></div>
+               </div></a></div>
+         <address>
+            <p><span class="LrzXr">1601 S. Martin Luther King Jr Blvd, </span><span class="LrzXr">Tallahassee, FL&nbsp; 32307</span></p>
+         </address>
+      </div>
+      <div class="contact-box">
+         <div class="contact-box__holder"><a href="https://www.famu.edu/info/directory/index.php" class="title">Contact Us</a><a href="tel:8505993000" class="tel">
+               							(850) 599-3000
+               						</a></div>
+         <ul class="social">
+            <li class="facebook"><a href="https://www.facebook.com/FAMU1887">facebook</a></li>
+            <li class="instagram"><a href="https://www.instagram.com/famu_1887">instagram</a></li>
+            <li class="twitter"><a href="https://x.com/FAMU_1887">twitter</a></li>
+            <li class="youtube"><a href="https://www.youtube.com/user/FAMUTube1887">youtube</a></li>
+         </ul>
+      </div>
+   </div>
+   <div class="info-block">
+      <ul class="doc">
+         <li><a xmlns:ouc="http://omniupdate.com/XSL/Variables" href="https://www.famu.edu/terms-of-use.php">Terms of Use</a></li>
+         <li><a xmlns:ouc="http://omniupdate.com/XSL/Variables" href="https://www.famu.edu/legal-notice.php">Legal Notice</a></li>
+         <li><a xmlns:ouc="http://omniupdate.com/XSL/Variables" href="https://www.famu.edu/administration/compliance-and-ethics/titleix/index.php">Title IX</a></li>
+         <li><a xmlns:ouc="http://omniupdate.com/XSL/Variables" href="https://secure.ethicspoint.com/domain/media/en/gui/74408/index.html?reloadPage=1">Ethics Hotline</a></li>
+         <li><a xmlns:ouc="http://omniupdate.com/XSL/Variables" href="https://www.famu.edu/accessibility/index.php">Accessibility</a></li>
+         <li><a xmlns:ouc="http://omniupdate.com/XSL/Variables" href="https://www.famu.edu/feedback.php">Feedback</a></li>
+      </ul>
+      <div class="copyright-block"><span class="copyright"><span id="directedit">©</span> 2026 Florida Agricultural and Mechanical University.
+            					</span><div class="by-block"><span>All Rights Reserved</span></div>
+      </div>
+   </div>
+</footer></div>
+      
+<!-- These will be moved to listing page template-footcode
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.15/lodash.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vue"></script>
+ -->
+<script src="/_resources/js/_compiled/main.js"></script>
+
+
+<!-- Insert google analytics here -->
+      <div id="ou-hidden" style="display:none;"><a id="de" rel="nofollow" href="https://a.cms.omniupdate.com/11/?skin=oucampus&amp;account=famu&amp;site=www&amp;action=de&amp;path=/administration/strategic-planning-analysis-and-institutional-effectiveness/institutional-research/factbook_files/index.pcf">©</a></div><script>
+			if(document.getElementById("de") != null && document.getElementById("directedit")) {
+				var link = document.getElementById("de").parentNode.innerHTML;
+				document.getElementById("de").parentNode.innerHTML = "";
+				document.getElementById("directedit").innerHTML = link.replace(/^\s+|\s+$/gm,'');
+			}
+		</script>
+      <script src="https://websiteassets.famu.edu/ou-alerts/alerts-config.alerts.js?v=2.1-20260908132117"></script>
+<script>
+	// archive alert processing
+	if (document.getElementById(ouEmergencyAlerts.archivedAlertDivId)) {
+		ouEmergencyAlerts.loadAlertFeed("processAlertFeedForArchivePage", "activeAlertFeed", "archiveActiveAlertHeading");  
+		setTimeout(function() {
+			ouEmergencyAlerts.loadAlertFeed("processAlertFeedForArchivePage", "archiveAlertFeed", "archiveAlertHeading");
+		}, 200);
+	}
+	// active alert processing
+	ouEmergencyAlerts.determineActiveAlertOutput();
+</script><script type="text/template" id="oualerts-active-announcement">
+<div id="oualerts-active-alert-display" class="oualerts-notify oualerts-notify-announcement oualerts-top oualerts-top-fixed ouAlertsFadeInDown oualerts-animated-fast" role="alert">
+	<div class="oualerts-notify-body">
+		{% if (o.showDate) { %}
+		<div class="oualerts-notify-date">{%=ouEmergencyAlerts.alertDateFormat("F d, Y h:i A",o.pubDate)%}</div>
+		{% } %}
+		<h3 class="oualerts-notify-title">
+			
+						<svg class="oualerts-notify-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 271 286"><path fill-rule="evenodd" d="M241.964 157.267v69.997c0 5.11-5.639 8.199-9.934 5.442l-86.454-55.51h-13.388l11.06 28.862c18.297 3.828 32.042 20.078 32.042 39.544 0 22.311-18.056 40.398-40.328 40.398-17.471 0-32.347-11.13-37.949-26.698l-.0122.005-31.4593-82.111h-5.3193C26.9624 177.196 0 150.187 0 116.869c0-33.3175 26.9624-60.3268 60.2222-60.3268h85.3538L232.03 1.0324c4.295-2.7574 9.934.3319 9.934 5.4417v69.9975h18.282c5.939 0 10.754 4.8231 10.754 10.7727v59.2497c0 5.95-4.815 10.773-10.754 10.773h-18.282zm-15.055 54.237l-75.278-48.334V70.5682l75.278-48.3337V211.504zm15.055-69.319h13.98V91.5533h-13.98v50.6317z" clip-rule="evenodd"/></svg>
+					
+			{%=o.title%}
+		</h3>
+		{% if (o.subtitle) { %}
+		<p class="oualerts-notify-subtitle"><strong>{%=o.subtitle %}</strong></p>
+		{% } %}
+		{% if (o.description) { %}
+		<p class="oualerts-notify-msg">{%=o.description %}
+			{% } %}
+			{% if (o.guid) { %}
+			<br>
+			<a href="{%=o.guid %}" class="oualerts-notify-link">Read More...</a>
+			{% } %}
+			{% if (o.description) { %}
+		</p>
+		{% } %}
+		<p class="oualerts-notify-footer">
+			<button class="oualerts-close-button" id="oualerts-close-button">Close</button>
+		</p>
+	</div>
+</div>
+
+</script>
+<script type="text/template" id="oualerts-active-warning">
+<div id="oualerts-active-alert-display" class="oualerts-notify oualerts-notify-warning oualerts-top oualerts-top-fixed ouAlertsFadeInDown oualerts-animated-fast" role="alert">
+	<div class="oualerts-notify-body">
+		{% if (o.showDate) { %}
+		<div class="oualerts-notify-date">{%=ouEmergencyAlerts.alertDateFormat("F d, Y h:i A",o.pubDate)%}</div>
+		{% } %}
+		<h3 class="oualerts-notify-title">
+			
+						<svg class="oualerts-notify-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 273 273"><path fill-rule="evenodd" d="M273 136.5c0 75.387-61.113 136.5-136.5 136.5C61.1131 273 0 211.887 0 136.5 0 61.1131 61.1131 0 136.5 0 211.887 0 273 61.1131 273 136.5zM123 58v105h27V58h-27zm0 157v-26.5h27V215h-27z" clip-rule="evenodd"/></svg>
+					
+			{%=o.title%}
+		</h3>
+		{% if (o.subtitle) { %}
+		<p class="oualerts-notify-subtitle"><strong>{%=o.subtitle %}</strong></p>
+		{% } %}
+		{% if (o.description) { %}
+		<p class="oualerts-notify-msg">{%=o.description %}
+			{% } %}
+			{% if (o.guid) { %}
+			<br>
+			<a href="{%=o.guid %}" class="oualerts-notify-link">Read More...</a>
+			{% } %}
+			{% if (o.description) { %}
+		</p>
+		{% } %}
+		<p class="oualerts-notify-footer">
+			<button class="oualerts-close-button" id="oualerts-close-button">Close</button>
+		</p>
+	</div>
+</div>
+
+</script>
+<script type="text/template" id="oualerts-active-emergency">
+<div id="oualerts-active-alert-display" class="oualerts-notify oualerts-notify-emergency oualerts-top oualerts-top-fixed ouAlertsFadeInDown oualerts-animated-fast" role="alert">
+	<div class="oualerts-notify-body">
+		{% if (o.showDate) { %}
+		<div class="oualerts-notify-date">{%=ouEmergencyAlerts.alertDateFormat("F d, Y h:i A",o.pubDate)%}</div>
+		{% } %}
+		<h3 class="oualerts-notify-title">
+			
+						<svg class="oualerts-notify-icon" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 298 273"><path fill-rule="evenodd" d="M137.626 7.553c4.947-8.9403 17.801-8.9403 22.748 0l135.948 245.652c4.795 8.665-1.471 19.295-11.374 19.295H13.0524c-9.903 0-16.1695-10.63-11.3744-19.295L137.626 7.553zM136.5 85v100h25V85h-25zm0 149.5v-24h25v24h-25z" clip-rule="evenodd"/></svg>
+					
+			{%=o.title%}
+		</h3>
+		{% if (o.subtitle) { %}
+		<p class="oualerts-notify-subtitle"><strong>{%=o.subtitle %}</strong></p>
+		{% } %}
+		{% if (o.description) { %}
+		<p class="oualerts-notify-msg">{%=o.description %}
+			{% } %}
+			{% if (o.guid) { %}
+			<br>
+			<a href="{%=o.guid %}" class="oualerts-notify-link">Read More...</a>
+			{% } %}
+			{% if (o.description) { %}
+		</p>
+		{% } %}
+		<p class="oualerts-notify-footer">
+			<button class="oualerts-close-button" id="oualerts-close-button">Close</button>
+		</p>
+	</div>
+</div>
+
+</script>
+<script type="text/template" id="oualerts-archived-template">
+{% if (o[0].htmlHeading) { %}
+<h2 class="oualerts-archive-main-heading">{%=o[0].htmlHeading %}</h2>
+{% } %}
+<ul class="oualerts-achive-list">
+	{% for (var i=0; o.length > i; i++) { %}
+	<li class="oualerts-achive-list-item oualerts-archive-type-{%=o[i].severity%}">
+		<div class="oualerts-achive-list-item-inner">
+			<h3 class="oualerts-archive-title">{%=o[i].title%}</h3>
+			<div class="oualerts-archive-date">{%=ouEmergencyAlerts.alertDateFormat("F d, Y h:i A",o[i].pubDate)%}</div>
+			{% if (o[i].subtitle) { %}
+			<p class="oualerts-archive-subtitle"><strong>{%=o[i].subtitle %}</strong></p>
+			{% } %}
+			{% if (o[i].description) { %}
+			<p class="oualerts-archive-msg">{%=o[i].description %}
+				{% } %}
+				{% if (o[i].guid) { %}
+				<a href="{%=o[i].guid %}" class="oualerts-archive-link">{%=ouEmergencyAlerts[o[i].severity + "Archive"].readMoreText%}</a>
+				{% } %}
+				{% if (o[i].description) { %}
+			</p>
+			{% } %}
+			{% if (o[i].updates) { %}
+			<h4 class="oualerts-archive-list-update-header">{%=ouEmergencyAlerts[o[i].severity + "Archive"].updateText %}</h4>
+			<ul class="oualerts-achive-list-update">
+				{% for (var k=0; o[i].updates.length > k; k++) { %}
+				<li class="oualerts-achive-list-item-update">
+					<div class="oualerts-achive-list-item-update-inner">
+						<h5 class="oualerts-archive-title-update">{%=o[i].updates[k].title%}</h5>
+						<div class="oualerts-archive-date-update">{%=ouEmergencyAlerts.alertDateFormat("F d, Y h:i A",o[i].updates[k].pubDate)%}</div>
+						{% if (o[i].updates[k].subtitle) { %}
+						<p class="oualerts-archive-subtitle-update"><strong>{%=o[i].updates[k].subtitle %}</strong></p>
+						{% } %}
+						{% if (o[i].updates[k].description) { %}
+						<p class="oualerts-archive-msg-update">{%=o[i].updates[k].description %}
+							{% } %}
+							{% if (o[i].updates[k].guid) { %}
+							<a href="{%=o[i].updates[k].guid %}" class="oualerts-archive-link-update">{%=ouEmergencyAlerts[o[i].severity + "Archive"].readMoreText%}</a>
+							{% } %}
+							{% if (o[i].updates[k].description) { %}
+						</p>
+						{% } %}
+					</div>
+				</li>
+				{% } %}
+			</ul>
+			{% } %}
+		</div>
+	</li>
+	{% } %}
+</ul>
+</script>
+<!-- ouc:info uuid="3328b88d-4c33-4e89-ab90-60514a55be6a"/ --></body>
+</html>

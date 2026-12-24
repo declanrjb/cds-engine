@@ -1,0 +1,6 @@
+  .search-block-form  input{max-width: 80%;}
+  @media(max-width: 840px) {.search-block-form  input{font-size: 23px;max-width: 70%;}}
+
+    .search-block-form input {
+      max-width: 80%;
+  }
